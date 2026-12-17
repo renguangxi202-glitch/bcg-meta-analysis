@@ -1,0 +1,15 @@
+"metric","value"
+"k",13
+"Residual tau^2",0.0763546947056598
+"Residual I^2 (%)",68.3931305090481
+"R^2 (% of heterogeneity explained)",75.6244783614905
+"QE",30.7330900107493
+"QE df",11
+"QE p",0.00121429098742004
+"QM (Wald, z-based model)",16.3571255721594
+"QM df",1
+"QM p (Wald)",5.24585597430605e-05
+"F test (Knapp-Hartung)",12.5905455260742
+"F df1",1
+"F df2",11
+"F p (Knapp-Hartung)",0.0045655455889566

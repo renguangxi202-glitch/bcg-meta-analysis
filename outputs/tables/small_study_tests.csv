@@ -1,0 +1,4 @@
+"test","statistic","value","df","p_value","detail"
+"Egger regression test (mixed-effects, predictor = SE)","t",-0.781154103720156,11,0.451196696811733,"Limit estimate (SEI -> 0): log RR = -0.510 (95% CI -1.212 to 0.191)"
+"Begg-Mazumdar rank correlation test","Kendall tau",0.0256410256410256,NA,0.952361907960866,"No evidence of rank correlation between effect size and sampling variance"
+"Trim-and-fill (random side, L0 estimator)","k0 (imputed studies)",1,NA,NA,"Adjusted pooled RR = 0.52 (95% CI 0.37-0.74); k = 14 studies after imputation"
