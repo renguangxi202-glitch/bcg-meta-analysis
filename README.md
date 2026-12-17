@@ -8,6 +8,7 @@
 ![Data](https://img.shields.io/badge/data-metafor%3A%3Adat.bcg%20(13%20trials)-1b3a5c)
 ![Method](https://img.shields.io/badge/method-REML%20%2B%20Knapp--Hartung-2a9d8f)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+[![Reproduce analysis](https://github.com/renguangxi202-glitch/bcg-meta-analysis/actions/workflows/reproduce.yml/badge.svg)](https://github.com/renguangxi202-glitch/bcg-meta-analysis/actions/workflows/reproduce.yml)
 
 ---
 
